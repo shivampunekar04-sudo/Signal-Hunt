@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Signal Hunt • North Sound</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand"><svg width="42" height="42" viewBox="0 0 42 42" fill="none" stroke="currentColor" stroke-width="3"><path d="M1 21h8l4-11 6 23 6-29 5 24 4-7h7"/></svg><h1>Signal Hunt</h1></div>
+  <div class="tools"><button id="audio">Sound off</button><button id="guide">How to play</button><button id="new">New hunt</button></div>
+</header>
+<main>
+  <section class="mission">
+    <div><small>SEARCH &amp; RESCUE &nbsp; / &nbsp; NORTH SOUND</small><h2>Find the missing beacon</h2></div>
+    <div class="tools"><span id="timer">Untimed</span><select id="mode" aria-label="Difficulty"><option>Training</option><option>Expert · 120 s</option></select></div>
+  </section>
+  <div class="deck">
+    <div class="map card">
+      <div class="row"><small>01 &nbsp; / &nbsp; BEARING MAP</small><span id="count">0 bearings</span></div>
+      <canvas id="map" width="1520" height="920" aria-label="Map of three stations and lines of bearing. Tap to aim or use the controls."></canvas>
+      <div class="legend"><span>◉ &nbsp;Active station</span><span>━ &nbsp;Logged bearing</span><span>◇ &nbsp;Estimated fix</span></div>
+    </div>
+    <div class="card controls">
+      <div class="row"><small>02 &nbsp; / &nbsp; RECEIVER</small><span id="lock">Scanning</span></div>
+      <div class="section">
+        <div class="row"><label for="tune">Tune frequency</label><strong id="hz"></strong></div>
+        <canvas id="scope" width="660" height="216" aria-label="Frequency spectrum and waterfall. Tap a peak to tune."></canvas>
+        <input id="tune" type="range" min="5" max="115" step="1" value="45">
+        <div class="row axis"><span>100 Hz</span><span>2,300 Hz</span></div>
+        <div class="signal"><span id="pulse"></span>Find two short pulses and one long <b>● ● ▬</b></div>
+      </div>
+      <div class="section">
+        <div id="sites"><button id="s0">A</button><button id="s1">B</button><button id="s2">C</button></div>
+        <div class="row"><label for="angle">Antenna heading</label><strong id="degrees"></strong></div>
+        <input id="angle" type="range" min="0" max="359" value="45">
+        <div class="row axis"><span>N</span><span>E</span><span>S</span><span>W</span><span>N</span></div>
+        <div class="row power"><span>Peak level</span><b id="level"></b></div>
+        <div class="meter"><div id="bar"></div></div>
+        <button id="save">Log bearing</button>
+      </div>
+    </div>
+    <div class="card action"><div><small id="step">FIELD NOTES</small><p id="note" aria-live="polite"></p></div><button id="send">Send rescue</button></div>
+  </div>
+  <footer><span>Simulated radio · No live signals</span><span id="score">Score 0</span></footer>
+</main>
+<dialog id="help">
+  <small>FIELD MANUAL &nbsp; / &nbsp; NORTH SOUND</small>
+  <h2>Listen. Aim. Locate.</h2>
+  <p><b>1. Tune.</b> Look for two short flashes and a long one in a vertical column. Tap its peak, or drag the frequency slider. The dot follows your channel. Sound is optional.</p>
+  <p><b>2. Aim.</b> Tap the map or move the heading slider until the meter is strongest. A reading of −52 dB beats −70 dB. Use arrow keys on a slider for fine adjustment.</p>
+  <p><b>3. Log.</b> Save your angle and repeat at the next station. Use the same channel. A new bearing at the same station replaces the old one.</p>
+  <p><b>4. Rescue.</b> The diamond marks the estimated position. In training get within 650 m using two or three stations. Expert mode requires all three, within 320 m, in 120 seconds. You get one dispatch and decoys can fool you.</p>
+  <p>Expert time starts on your first adjustment. Opening this guide pauses the clock. A mode change starts a fresh hunt.</p>
+  <button id="close">Back to the search</button>
+</dialog>
+<script src="radio.js"></script>
+<script src="chart.js"></script>
+<script src="game.js"></script>
+</body></html>
