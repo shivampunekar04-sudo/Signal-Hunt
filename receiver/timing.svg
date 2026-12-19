@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 540">
+<title>Clocked detector response to four simulated carriers</title>
+<rect width="1000" height="540" fill="#0c1c29" rx="12"/>
+<g font-family="monospace" fill="#e1edf7">
+<text x="28" y="38" fill="#73ebc8" font-size="22">BEACON LOCK   /   RECEIVER TRACE</text>
+<text x="28" y="67" fill="#c1d5e0" font-size="15">40 accepted symbols per carrier    •    input above, detector pulse below</text>
+<path stroke="#436476" d="M150 107V495"/>
+<text x="151" y="100" fill="#c1d5e0" font-size="14">1</text>
+<path stroke="#193240" d="M170 107V495"/>
+<path stroke="#193240" d="M190 107V495"/>
+<path stroke="#193240" d="M210 107V495"/>
+<path stroke="#193240" d="M230 107V495"/>
+<path stroke="#193240" d="M250 107V495"/>
+<path stroke="#193240" d="M270 107V495"/>
+<path stroke="#193240" d="M290 107V495"/>
+<path stroke="#193240" d="M310 107V495"/>
+<path stroke="#193240" d="M330 107V495"/>
+<text x="331" y="100" fill="#c1d5e0" font-size="14">10</text>
+<path stroke="#436476" d="M350 107V495"/>
+<path stroke="#193240" d="M370 107V495"/>
+<path stroke="#193240" d="M390 107V495"/>
+<path stroke="#193240" d="M410 107V495"/>
+<path stroke="#193240" d="M430 107V495"/>
+<path stroke="#193240" d="M450 107V495"/>
+<path stroke="#193240" d="M470 107V495"/>
+<path stroke="#193240" d="M490 107V495"/>
+<path stroke="#193240" d="M510 107V495"/>
+<path stroke="#193240" d="M530 107V495"/>
+<text x="531" y="100" fill="#c1d5e0" font-size="14">20</text>
+<path stroke="#436476" d="M550 107V495"/>
+<path stroke="#193240" d="M570 107V495"/>
+<path stroke="#193240" d="M590 107V495"/>
+<path stroke="#193240" d="M610 107V495"/>
+<path stroke="#193240" d="M630 107V495"/>
+<path stroke="#193240" d="M650 107V495"/>
+<path stroke="#193240" d="M670 107V495"/>
+<path stroke="#193240" d="M690 107V495"/>
+<path stroke="#193240" d="M710 107V495"/>
+<path stroke="#193240" d="M730 107V495"/>
+<text x="731" y="100" fill="#c1d5e0" font-size="14">30</text>
+<path stroke="#436476" d="M750 107V495"/>
+<path stroke="#193240" d="M770 107V495"/>
+<path stroke="#193240" d="M790 107V495"/>
+<path stroke="#193240" d="M810 107V495"/>
+<path stroke="#193240" d="M830 107V495"/>
+<path stroke="#193240" d="M850 107V495"/>
+<path stroke="#193240" d="M870 107V495"/>
+<path stroke="#193240" d="M890 107V495"/>
+<path stroke="#193240" d="M910 107V495"/>
+<path stroke="#193240" d="M930 107V495"/>
+<text x="931" y="100" fill="#c1d5e0" font-size="14">40</text>
+<path stroke="#436476" d="M950 107V495"/>
+<text x="28" y="135" fill="#ffffff" font-size="17">520Hz</text>
+<text x="28" y="158" fill="#73ebc8" font-size="13">symbol</text>
+<path d="M150 143 V123 h20 V143 h20 V123 h20 V143 h20 V123 h20 V123 h20 V123 h20 V143 h20 V143 h20 V143 h20 V123 h20 V143 h20 V123 h20 V143 h20 V123 h20 V123 h20 V123 h20 V143 h20 V143 h20 V143 h20 V123 h20 V143 h20 V123 h20 V143 h20 V123 h20 V123 h20 V123 h20 V143 h20 V143 h20 V143 h20 V123 h20 V143 h20 V123 h20 V143 h20 V123 h20 V123 h20 V123 h20 V143 h20 V143 h20 V143 h20" fill="none" stroke="#73ebc8" stroke-width="2.5"/>
+<text x="28" y="194" fill="#ffb45a" font-size="13">hit</text>
+<path d="M150 179 V179 h20 V179 h20 V179 h20 V179 h20 V179 h20 V179 h20 V179 h20 V179 h20 V179 h20 V179 h20 V179 h20 V179 h20 V179 h20 V179 h20 V179 h20 V179 h20 V179 h20 V179 h20 V179 h20 V159 h20 V179 h20 V179 h20 V179 h20 V179 h20 V179 h20 V179 h20 V179 h20 V179 h20 V179 h20 V159 h20 V179 h20 V179 h20 V179 h20 V179 h20 V179 h20 V179 h20 V179 h20 V179 h20 V179 h20 V159 h20" fill="none" stroke="#ffb45a" stroke-width="2.5"/>
+<text x="28" y="233" fill="#ffffff" font-size="17">960Hz</text>
+<text x="28" y="256" fill="#73ebc8" font-size="13">symbol</text>
+<path d="M150 241 V221 h20 V221 h20 V221 h20 V221 h20 V221 h20 V221 h20 V221 h20 V221 h20 V221 h20 V221 h20 V221 h20 V221 h20 V221 h20 V221 h20 V221 h20 V221 h20 V221 h20 V221 h20 V221 h20 V221 h20 V221 h20 V221 h20 V221 h20 V221 h20 V221 h20 V221 h20 V221 h20 V221 h20 V221 h20 V221 h20 V221 h20 V221 h20 V221 h20 V221 h20 V221 h20 V221 h20 V221 h20 V221 h20 V221 h20 V221 h20" fill="none" stroke="#73ebc8" stroke-width="2.5"/>
+<text x="28" y="292" fill="#ffb45a" font-size="13">hit</text>
+<path d="M150 277 V277 h20 V277 h20 V277 h20 V277 h20 V277 h20 V277 h20 V277 h20 V277 h20 V277 h20 V277 h20 V277 h20 V277 h20 V277 h20 V277 h20 V277 h20 V277 h20 V277 h20 V277 h20 V277 h20 V277 h20 V277 h20 V277 h20 V277 h20 V277 h20 V277 h20 V277 h20 V277 h20 V277 h20 V277 h20 V277 h20 V277 h20 V277 h20 V277 h20 V277 h20 V277 h20 V277 h20 V277 h20 V277 h20 V277 h20 V277 h20" fill="none" stroke="#ffb45a" stroke-width="2.5"/>
+<text x="28" y="331" fill="#ffffff" font-size="17">1920Hz</text>
+<text x="28" y="354" fill="#73ebc8" font-size="13">symbol</text>
+<path d="M150 339 V319 h20 V319 h20 V319 h20 V319 h20 V339 h20 V339 h20 V339 h20 V339 h20 V339 h20 V339 h20 V319 h20 V319 h20 V319 h20 V319 h20 V339 h20 V339 h20 V339 h20 V339 h20 V339 h20 V339 h20 V319 h20 V319 h20 V319 h20 V319 h20 V339 h20 V339 h20 V339 h20 V339 h20 V339 h20 V339 h20 V319 h20 V319 h20 V319 h20 V319 h20 V339 h20 V339 h20 V339 h20 V339 h20 V339 h20 V339 h20" fill="none" stroke="#73ebc8" stroke-width="2.5"/>
+<text x="28" y="390" fill="#ffb45a" font-size="13">hit</text>
+<path d="M150 375 V375 h20 V375 h20 V375 h20 V375 h20 V375 h20 V375 h20 V375 h20 V375 h20 V375 h20 V375 h20 V375 h20 V375 h20 V375 h20 V375 h20 V375 h20 V375 h20 V375 h20 V375 h20 V375 h20 V375 h20 V375 h20 V375 h20 V375 h20 V375 h20 V375 h20 V375 h20 V375 h20 V375 h20 V375 h20 V375 h20 V375 h20 V375 h20 V375 h20 V375 h20 V375 h20 V375 h20 V375 h20 V375 h20 V375 h20 V375 h20" fill="none" stroke="#ffb45a" stroke-width="2.5"/>
+<text x="28" y="429" fill="#ffffff" font-size="17">300Hz</text>
+<text x="28" y="452" fill="#73ebc8" font-size="13">symbol</text>
+<path d="M150 437 V417 h20 V437 h20 V417 h20 V437 h20 V417 h20 V437 h20 V417 h20 V437 h20 V417 h20 V437 h20 V417 h20 V437 h20 V417 h20 V437 h20 V417 h20 V437 h20 V417 h20 V437 h20 V417 h20 V437 h20 V417 h20 V437 h20 V417 h20 V437 h20 V417 h20 V437 h20 V417 h20 V437 h20 V417 h20 V437 h20 V417 h20 V437 h20 V417 h20 V437 h20 V417 h20 V437 h20 V417 h20 V437 h20 V417 h20 V437 h20" fill="none" stroke="#73ebc8" stroke-width="2.5"/>
+<text x="28" y="488" fill="#ffb45a" font-size="13">hit</text>
+<path d="M150 473 V473 h20 V473 h20 V473 h20 V473 h20 V473 h20 V473 h20 V473 h20 V473 h20 V473 h20 V473 h20 V473 h20 V473 h20 V473 h20 V473 h20 V473 h20 V473 h20 V473 h20 V473 h20 V473 h20 V473 h20 V473 h20 V473 h20 V473 h20 V473 h20 V473 h20 V473 h20 V473 h20 V473 h20 V473 h20 V473 h20 V473 h20 V473 h20 V473 h20 V473 h20 V473 h20 V473 h20 V473 h20 V473 h20 V473 h20 V473 h20" fill="none" stroke="#ffb45a" stroke-width="2.5"/>
+<text x="28" y="520" fill="#c1d5e0" font-size="13">Simulated FFT inputs   /   reset and idle cycles omitted</text>
+</g></svg>
