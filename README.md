@@ -4,6 +4,10 @@ A rescue beacon is transmitting somewhere in North Sound. A steady carrier and s
 
 **[Download the offline game](https://raw.githubusercontent.com/shivampunekar04-sudo/Signal-Hunt/main/Signal-Hunt.html)** · Save the file as `Signal-Hunt.html` and open it in a modern browser. If the link displays source, use Save As. No installs, radio hardware or microphone permissions are required.
 
+## Try the hardware receiver in simulation
+
+The [Beacon Lock RTL lab](receiver/README.md) feeds the same simulated FFT signals into a Verilog pulse detector. Run the self-checking tests or inspect the timing diagram to see why a decoy fails. The offline game works independently.
+
 ## Your first rescue
 
 1. **Tune.** Tap a peak in the spectrum. Look for a repeating short, short, long pattern in the waterfall. The dot and optional sound follow your channel.
