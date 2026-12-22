@@ -45,3 +45,8 @@ The second command rebuilds the portable HTML from the source modules. There are
 ## Try a harder experiment
 
 Log a bearing a few degrees off the peak. Compare the estimated position after two bearings and after adding the third. Why does the same angular mistake cause a bigger position error when two lines are almost parallel?
+
+
+## Measure distance with a ping
+
+[Echo Ranger](echo-ranger/) is a companion DSP experiment. Switch from radio bearings to simulated underwater sonar and see why a louder reflection can give the wrong range. Run `cd echo-ranger && make demo` with a C11 compiler, Make and Python 3.9+. The game runs independently.
